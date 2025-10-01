@@ -1,0 +1,10 @@
+Slide 1 – Title: Project name, tagline, logo
+Slide 2 – Problem: Pain points, real-world examples
+Slide 3 – Solution: Your MVP and how it works
+Slide 4 – Market Opportunity: TAM/SAM/SOM or market size
+Slide 5 – Product Demo: Screenshots or 90-sec demo video
+Slide 6 – Business Model: How you make money
+Slide 7 – Traction: Early adopters, pilots, feedback
+Slide 8 – Competition: Alternatives + why you’re better
+Slide 9 – Team: Who you are + why you’ll win
+Slide 10 – Roadmap/Ask: What’s next + what you need (funding, partners, etc.)
